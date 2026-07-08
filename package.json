@@ -1,0 +1,19 @@
+{
+  "name": "mobi-hr-root",
+  "version": "1.0.0",
+  "description": "Orchestrator for Mobi HR MERN stack EMS",
+  "scripts": {
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install --legacy-peer-deps",
+    "install-all": "npm run install-server && npm run install-client",
+    "build-client": "cd client && npm run build",
+    "build": "npm run install-server && npm run install-client && npm run build-client",
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && npm run test"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
